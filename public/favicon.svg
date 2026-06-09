@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="32" fill="#129AE8"/>
+  <path d="M80 38 C68 38 58 48 58 60 C58 72 68 82 80 82 C92 82 102 72 102 60 C102 48 92 38 80 38Z" fill="#E8A020" opacity="0.9"/>
+  <path d="M80 52 C74 52 70 56 70 62 C70 68 74 72 80 72 C86 72 90 68 90 62 C90 56 86 52 80 52Z" fill="#129AE8"/>
+  <text x="80" y="118" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">SooKac</text>
+</svg>
